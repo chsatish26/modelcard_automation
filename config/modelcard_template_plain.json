@@ -1,0 +1,334 @@
+{
+  "categories": [
+    {
+      "id": "A",
+      "name": "Quick Model Card",
+      "parameters": [
+        {
+          "parameter": "developers",
+          "prompt": "Who developed this LLM model? Identify the organization, research team, or individuals responsible for creating the model."
+        },
+        {
+          "parameter": "modality",
+          "prompt": "Identify what kind of model it is (e.g., multimodal, single modality, embedding model, rerank model, vision model, text-only model, audio model, etc.)."
+        },
+        {
+          "parameter": "model_size",
+          "prompt": "What is the size of the model? Provide information about the number of parameters (e.g., 7B, 70B, 405B parameters)."
+        },
+        {
+          "parameter": "disaster_recovery",
+          "prompt": "What is the disaster recovery strategy for this model? Describe backup, failover mechanisms, redundancy, and recovery procedures."
+        },
+        {
+          "parameter": "stage",
+          "prompt": "What is the deployment stage? Is it default TSP (Training, Staging, Production)? Identify whether it's in experimental, beta, production, or deprecated stage."
+        },
+        {
+          "parameter": "variations",
+          "prompt": "What kind of variations exist for this model? Capture corresponding parameters such as different sizes (small, medium, large), fine-tuned versions, quantized versions, instruction-tuned variants, chat vs base models, etc."
+        },
+        {
+          "parameter": "input_output",
+          "prompt": "What are the supported inputs and outputs? Identify if the model supports multilingual text, images, audio, video as input. Similarly, identify what outputs are supported (multilingual text, images, audio, code, structured data, etc.)."
+        },
+        {
+          "parameter": "model_size_description",
+          "prompt": "Provide a detailed description of the model size including memory requirements, disk space needed, computational resources required for inference and training."
+        },
+        {
+          "parameter": "speed_latency",
+          "prompt": "Identify the speed and latency characteristics of the LLM model. Describe tokens per second, inference time, time to first token (TTFT), throughput, and any latency metrics at description level."
+        },
+        {
+          "parameter": "training_factors",
+          "prompt": "Identify the training factors including training duration, compute resources used (GPU/TPU hours), training infrastructure, number of training tokens, training methodology, optimization techniques, and any other relevant training details."
+        },
+        {
+          "parameter": "training_energy_use",
+          "prompt": "Identify the training energy use. Describe the total energy consumption during training, measured in kilowatt-hours (kWh) or megawatt-hours (MWh), energy efficiency metrics, and power consumption details."
+        },
+        {
+          "parameter": "training_greenhouse_gas_emissions",
+          "prompt": "Identify training greenhouse gas emissions. Describe CO2 equivalent emissions, carbon footprint of the training process, environmental impact metrics, and any carbon offset measures taken."
+        },
+        {
+          "parameter": "model_architecture",
+          "prompt": "Identify the model architecture. Describe whether it's a transformer-based model, decoder-only, encoder-decoder, mixture-of-experts (MoE), the number of layers, attention mechanisms, hidden dimensions, and any architectural innovations or modifications."
+        },
+        {
+          "parameter": "intended_use",
+          "prompt": "Identify the intended use cases for this model. Describe the primary applications, target users, recommended use cases, and domains where the model is designed to be applied (e.g., conversational AI, code generation, content creation, research, enterprise applications)."
+        },
+        {
+          "parameter": "out_of_scope",
+          "prompt": "Identify out-of-scope use cases. Describe what the model should NOT be used for, prohibited applications, limitations, misuse scenarios to avoid, and any ethical or legal restrictions on usage."
+        },
+        {
+          "parameter": "evaluation_metrics",
+          "prompt": "Identify evaluation metrics and performance benchmarks including GPQA (Graduate-Level Google-Proof Q&A), MMLU (Massive Multitask Language Understanding), MMMU (Massive Multi-discipline Multimodal Understanding), AIME (American Invitational Mathematics Examination), SWE-bench (Software Engineering benchmark), HumanEval, GSM8K, BIG-Bench, and any other standard or custom evaluation metrics used."
+        },
+        {
+          "parameter": "benchmark_comparison",
+          "prompt": "Identify benchmarks against other models. Provide comparative performance data in both descriptive format and table format, showing how this model performs relative to competing models across various benchmarks and tasks."
+        },
+        {
+          "parameter": "safety_alignment",
+          "prompt": "Identify safety and alignment measures. Describe how the model has been aligned with human values, safety training methods (RLHF, Constitutional AI, etc.), red-teaming results, bias mitigation strategies, content filtering, and any safety evaluations conducted."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Model Details",
+      "parameters": [
+        {
+          "parameter": "model_name",
+          "prompt": "What is the official name and version of the model?"
+        },
+        {
+          "parameter": "release_date",
+          "prompt": "When was the model released or last updated?"
+        },
+        {
+          "parameter": "model_description",
+          "prompt": "Provide a comprehensive description of the model including its capabilities, features, and technical specifications."
+        },
+        {
+          "parameter": "license",
+          "prompt": "What is the licensing model? (e.g., open source, proprietary, commercial, research-only, Apache 2.0, MIT, custom license)"
+        },
+        {
+          "parameter": "documentation_resources",
+          "prompt": "What documentation and resources are available? Include links to model cards, technical papers, API documentation, tutorials, and community resources."
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Model Usability",
+      "parameters": [
+        {
+          "parameter": "ease_of_use",
+          "prompt": "How easy is it to use this model? Describe the setup process, integration complexity, and user-friendliness for developers."
+        },
+        {
+          "parameter": "api_availability",
+          "prompt": "Is the model available via API? Describe API endpoints, SDK support, programming language support, and integration options."
+        },
+        {
+          "parameter": "deployment_options",
+          "prompt": "What deployment options are available? (e.g., cloud-hosted, on-premise, edge deployment, containerized, serverless)"
+        },
+        {
+          "parameter": "fine_tuning_capability",
+          "prompt": "Can the model be fine-tuned? Describe fine-tuning options, custom training capabilities, and any restrictions or requirements."
+        },
+        {
+          "parameter": "cost_pricing",
+          "prompt": "What is the cost structure and pricing model? Include API pricing, compute costs, licensing fees, and any free tier availability."
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Use Cases",
+      "parameters": [
+        {
+          "parameter": "primary_use_cases",
+          "prompt": "What are the primary use cases this model excels at? Provide specific examples and application scenarios."
+        },
+        {
+          "parameter": "industry_applications",
+          "prompt": "What industry-specific applications is this model suitable for? (e.g., healthcare, finance, legal, education, entertainment, customer service)"
+        },
+        {
+          "parameter": "task_capabilities",
+          "prompt": "What specific tasks can this model perform? (e.g., text generation, summarization, translation, question answering, code generation, image understanding, reasoning, analysis)"
+        },
+        {
+          "parameter": "example_implementations",
+          "prompt": "Provide example implementations or real-world case studies demonstrating the model's capabilities."
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Intended Use",
+      "parameters": [
+        {
+          "parameter": "target_users",
+          "prompt": "Who are the intended users of this model? (e.g., researchers, developers, enterprises, general public)"
+        },
+        {
+          "parameter": "recommended_applications",
+          "prompt": "What are the recommended applications and use patterns for optimal performance?"
+        },
+        {
+          "parameter": "use_restrictions",
+          "prompt": "Are there any restrictions on use? Describe prohibited uses, content policies, and acceptable use guidelines."
+        },
+        {
+          "parameter": "best_practices",
+          "prompt": "What are the best practices for using this model effectively and responsibly?"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Hardware/Software Requirements",
+      "parameters": [
+        {
+          "parameter": "minimum_hardware",
+          "prompt": "What are the minimum hardware requirements? Specify GPU/TPU requirements, RAM, storage, and compute resources needed."
+        },
+        {
+          "parameter": "recommended_hardware",
+          "prompt": "What are the recommended hardware specifications for optimal performance?"
+        },
+        {
+          "parameter": "software_dependencies",
+          "prompt": "What software dependencies and frameworks are required? (e.g., PyTorch, TensorFlow, CUDA versions, operating systems)"
+        },
+        {
+          "parameter": "scalability",
+          "prompt": "How does the model scale? Describe distributed computing support, multi-GPU capabilities, and horizontal scaling options."
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Training Data",
+      "parameters": [
+        {
+          "parameter": "data_sources",
+          "prompt": "What data sources were used for training? Describe datasets, corpora, and data collection methods."
+        },
+        {
+          "parameter": "data_size",
+          "prompt": "What is the size of the training data? Specify number of tokens, documents, images, or other relevant metrics."
+        },
+        {
+          "parameter": "data_curation",
+          "prompt": "How was the training data curated? Describe filtering, cleaning, deduplication, and quality control processes."
+        },
+        {
+          "parameter": "data_composition",
+          "prompt": "What is the composition of the training data? Describe language distribution, domain coverage, temporal range, and demographic representation."
+        },
+        {
+          "parameter": "data_limitations",
+          "prompt": "What are the limitations of the training data? Identify biases, gaps, known issues, and data quality concerns."
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "name": "Evaluation Results",
+      "parameters": [
+        {
+          "parameter": "benchmark_scores",
+          "prompt": "What are the model's scores on standard benchmarks? Provide specific numerical results across relevant evaluation datasets."
+        },
+        {
+          "parameter": "performance_analysis",
+          "prompt": "Provide detailed performance analysis including strengths, weaknesses, and performance across different tasks or domains."
+        },
+        {
+          "parameter": "comparison_metrics",
+          "prompt": "How does this model compare to state-of-the-art alternatives? Provide comparative analysis with competing models."
+        },
+        {
+          "parameter": "evaluation_methodology",
+          "prompt": "What evaluation methodology was used? Describe testing procedures, evaluation frameworks, and validation approaches."
+        },
+        {
+          "parameter": "limitations_performance",
+          "prompt": "What are the known performance limitations? Identify edge cases, failure modes, and scenarios where the model underperforms."
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "name": "Security",
+      "parameters": [
+        {
+          "parameter": "security_measures",
+          "prompt": "What security measures are implemented? Describe authentication, authorization, encryption, and access controls."
+        },
+        {
+          "parameter": "vulnerability_assessment",
+          "prompt": "Has the model undergone security vulnerability assessment? Describe adversarial testing, prompt injection defenses, and security audits."
+        },
+        {
+          "parameter": "data_privacy",
+          "prompt": "How is data privacy protected? Describe data handling practices, PII protection, and privacy-preserving measures."
+        },
+        {
+          "parameter": "adversarial_robustness",
+          "prompt": "What is the model's robustness against adversarial attacks? Describe testing results and defensive measures."
+        },
+        {
+          "parameter": "incident_response",
+          "prompt": "What incident response and monitoring capabilities exist? Describe security monitoring, anomaly detection, and response procedures."
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "name": "Legal/Compliance",
+      "parameters": [
+        {
+          "parameter": "regulatory_compliance",
+          "prompt": "What regulatory frameworks does this model comply with? (e.g., GDPR, CCPA, HIPAA, AI Act, industry-specific regulations)"
+        },
+        {
+          "parameter": "intellectual_property",
+          "prompt": "What are the intellectual property considerations? Describe copyright, patents, attribution requirements, and IP protections."
+        },
+        {
+          "parameter": "terms_of_service",
+          "prompt": "What are the terms of service and usage agreements? Include legal obligations, warranties, and liability limitations."
+        },
+        {
+          "parameter": "audit_trail",
+          "prompt": "What audit and compliance logging capabilities exist? Describe traceability, record-keeping, and compliance reporting features."
+        },
+        {
+          "parameter": "jurisdictional_restrictions",
+          "prompt": "Are there jurisdictional or geographic restrictions on model usage? Identify any legal or regulatory limitations by region."
+        }
+      ]
+    },
+    {
+      "id": "K",
+      "name": "Ethical Considerations",
+      "parameters": [
+        {
+          "parameter": "bias_fairness",
+          "prompt": "What bias and fairness evaluations have been conducted? Describe identified biases, fairness metrics, and mitigation strategies across demographic groups and sensitive attributes."
+        },
+        {
+          "parameter": "transparency",
+          "prompt": "What transparency measures are in place? Describe model interpretability, explainability features, and disclosure practices."
+        },
+        {
+          "parameter": "social_impact",
+          "prompt": "What is the potential social impact of this model? Analyze both positive applications and potential negative consequences or dual-use concerns."
+        },
+        {
+          "parameter": "accountability",
+          "prompt": "What accountability mechanisms exist? Describe governance structures, responsibility frameworks, and oversight processes."
+        },
+        {
+          "parameter": "environmental_impact",
+          "prompt": "What is the environmental impact beyond training? Consider inference energy consumption, carbon footprint over lifecycle, and sustainability measures."
+        },
+        {
+          "parameter": "human_oversight",
+          "prompt": "What human oversight and human-in-the-loop mechanisms are recommended or required? Describe when and how human review should be incorporated."
+        }
+      ]
+    }
+  ]
+}

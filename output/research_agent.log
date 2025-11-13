@@ -1,0 +1,267 @@
+2025-11-13 14:51:11 - __main__ - INFO - Starting Research Agent
+2025-11-13 14:51:11 - __main__ - INFO - Timestamp: 2025-11-13 14:51:11
+2025-11-13 14:51:11 - __main__ - INFO - 
+Configuration Summary:
+2025-11-13 14:51:11 - __main__ - INFO -   LLM Model: us.anthropic.claude-haiku-4-5-20251001-v1:0
+2025-11-13 14:51:11 - __main__ - INFO -   Region: us-east-1
+2025-11-13 14:51:11 - __main__ - INFO -   Input Folder: ./input_docs
+2025-11-13 14:51:11 - __main__ - INFO -   Output Folder: ./output
+2025-11-13 14:51:11 - __main__ - INFO -   Web Links: 1 configured
+2025-11-13 14:51:11 - research_agent - INFO - Initializing research agent components...
+2025-11-13 14:51:11 - bedrock_client - INFO - Initialized Bedrock client with model: us.anthropic.claude-haiku-4-5-20251001-v1:0
+2025-11-13 14:51:11 - research_agent - INFO - Loaded template with 11 categories
+2025-11-13 14:51:11 - research_agent - INFO - Research agent initialized successfully
+2025-11-13 14:51:11 - research_agent - INFO - ================================================================================
+2025-11-13 14:51:11 - research_agent - INFO - Starting research agent process
+2025-11-13 14:51:11 - research_agent - INFO - ================================================================================
+2025-11-13 14:51:11 - research_agent - INFO - 
+[1/6] Testing AWS Bedrock connection...
+2025-11-13 14:51:12 - bedrock_client - INFO - Bedrock connection test successful
+2025-11-13 14:51:12 - research_agent - INFO - 
+[2/6] Processing input documents...
+2025-11-13 14:51:12 - document_processor - INFO - Processing documents from: ./input_docs
+2025-11-13 14:51:14 - document_processor - INFO - Processed: Claude-Haiku-4-5-System-Card.pdf
+2025-11-13 14:51:14 - document_processor - INFO - Total documents processed: 1
+2025-11-13 14:51:14 - research_agent - INFO - 
+[3/6] Fetching web content...
+2025-11-13 14:51:15 - web_searcher - INFO - Fetching content from: https://www.anthropic.com/news/claude-haiku-4-5
+2025-11-13 14:51:15 - web_searcher - INFO - Successfully fetched 1 out of 1 URLs
+2025-11-13 14:51:15 - research_agent - INFO - Fetched content from 1 web sources
+2025-11-13 14:51:15 - research_agent - INFO - 
+[4/6] Combining sources...
+2025-11-13 14:51:15 - research_agent - INFO - Total combined content: 94379 characters
+2025-11-13 14:51:15 - research_agent - INFO - 
+[5/6] Extracting information using LLM...
+2025-11-13 14:51:15 - research_agent - INFO - Processing 11 categories with 66 total parameters
+2025-11-13 14:51:15 - research_agent - INFO - 
+Processing category: Quick Model Card (18 parameters)
+2025-11-13 14:51:15 - research_agent - INFO -   [1/66] Extracting: developers
+2025-11-13 14:51:15 - bedrock_client - INFO - Extracting information for prompt: Who developed this LLM model? Identify the organization, research team, or individuals responsible f...
+2025-11-13 14:51:21 - bedrock_client - INFO - Successfully extracted information (1649 chars)
+2025-11-13 14:51:21 - research_agent - INFO -   [2/66] Extracting: modality
+2025-11-13 14:51:21 - bedrock_client - INFO - Extracting information for prompt: Identify what kind of model it is (e.g., multimodal, single modality, embedding model, rerank model,...
+2025-11-13 14:51:28 - bedrock_client - INFO - Successfully extracted information (2295 chars)
+2025-11-13 14:51:28 - research_agent - INFO -   [3/66] Extracting: model_size
+2025-11-13 14:51:28 - bedrock_client - INFO - Extracting information for prompt: What is the size of the model? Provide information about the number of parameters (e.g., 7B, 70B, 40...
+2025-11-13 14:51:33 - bedrock_client - INFO - Successfully extracted information (1286 chars)
+2025-11-13 14:51:33 - research_agent - INFO -   [4/66] Extracting: disaster_recovery
+2025-11-13 14:51:33 - bedrock_client - INFO - Extracting information for prompt: What is the disaster recovery strategy for this model? Describe backup, failover mechanisms, redunda...
+2025-11-13 14:51:37 - bedrock_client - INFO - Successfully extracted information (1534 chars)
+2025-11-13 14:51:37 - research_agent - INFO -   [5/66] Extracting: stage
+2025-11-13 14:51:37 - bedrock_client - INFO - Extracting information for prompt: What is the deployment stage? Is it default TSP (Training, Staging, Production)? Identify whether it...
+2025-11-13 14:51:45 - bedrock_client - INFO - Successfully extracted information (2288 chars)
+2025-11-13 14:51:45 - research_agent - INFO -   [6/66] Extracting: variations
+2025-11-13 14:51:45 - bedrock_client - INFO - Extracting information for prompt: What kind of variations exist for this model? Capture corresponding parameters such as different siz...
+2025-11-13 14:52:00 - bedrock_client - INFO - Successfully extracted information (4361 chars)
+2025-11-13 14:52:00 - research_agent - INFO -   [7/66] Extracting: input_output
+2025-11-13 14:52:00 - bedrock_client - INFO - Extracting information for prompt: What are the supported inputs and outputs? Identify if the model supports multilingual text, images,...
+2025-11-13 14:52:09 - bedrock_client - INFO - Successfully extracted information (3345 chars)
+2025-11-13 14:52:09 - research_agent - INFO -   [8/66] Extracting: model_size_description
+2025-11-13 14:52:09 - bedrock_client - INFO - Extracting information for prompt: Provide a detailed description of the model size including memory requirements, disk space needed, c...
+2025-11-13 14:52:16 - bedrock_client - INFO - Successfully extracted information (2225 chars)
+2025-11-13 14:52:16 - research_agent - INFO -   [9/66] Extracting: speed_latency
+2025-11-13 14:52:16 - bedrock_client - INFO - Extracting information for prompt: Identify the speed and latency characteristics of the LLM model. Describe tokens per second, inferen...
+2025-11-13 14:52:21 - bedrock_client - INFO - Successfully extracted information (1733 chars)
+2025-11-13 14:52:21 - research_agent - INFO -   [10/66] Extracting: training_factors
+2025-11-13 14:52:21 - bedrock_client - INFO - Extracting information for prompt: Identify the training factors including training duration, compute resources used (GPU/TPU hours), t...
+2025-11-13 14:52:32 - bedrock_client - INFO - Successfully extracted information (3287 chars)
+2025-11-13 14:52:32 - research_agent - INFO -   [11/66] Extracting: training_energy_use
+2025-11-13 14:52:32 - bedrock_client - INFO - Extracting information for prompt: Identify the training energy use. Describe the total energy consumption during training, measured in...
+2025-11-13 14:52:36 - bedrock_client - INFO - Successfully extracted information (1586 chars)
+2025-11-13 14:52:36 - research_agent - INFO -   [12/66] Extracting: training_greenhouse_gas_emissions
+2025-11-13 14:52:36 - bedrock_client - INFO - Extracting information for prompt: Identify training greenhouse gas emissions. Describe CO2 equivalent emissions, carbon footprint of t...
+2025-11-13 14:52:42 - bedrock_client - INFO - Successfully extracted information (1667 chars)
+2025-11-13 14:52:42 - research_agent - INFO -   [13/66] Extracting: model_architecture
+2025-11-13 14:52:42 - bedrock_client - INFO - Extracting information for prompt: Identify the model architecture. Describe whether it's a transformer-based model, decoder-only, enco...
+2025-11-13 14:52:47 - bedrock_client - INFO - Successfully extracted information (1866 chars)
+2025-11-13 14:52:47 - research_agent - INFO -   [14/66] Extracting: intended_use
+2025-11-13 14:52:47 - bedrock_client - INFO - Extracting information for prompt: Identify the intended use cases for this model. Describe the primary applications, target users, rec...
+2025-11-13 14:53:02 - bedrock_client - INFO - Successfully extracted information (5011 chars)
+2025-11-13 14:53:02 - research_agent - INFO -   [15/66] Extracting: out_of_scope
+2025-11-13 14:53:02 - bedrock_client - INFO - Extracting information for prompt: Identify out-of-scope use cases. Describe what the model should NOT be used for, prohibited applicat...
+2025-11-13 14:53:25 - bedrock_client - INFO - Successfully extracted information (8112 chars)
+2025-11-13 14:53:25 - research_agent - INFO -   [16/66] Extracting: evaluation_metrics
+2025-11-13 14:53:25 - bedrock_client - INFO - Extracting information for prompt: Identify evaluation metrics and performance benchmarks including GPQA (Graduate-Level Google-Proof Q...
+2025-11-13 14:53:44 - bedrock_client - INFO - Successfully extracted information (6897 chars)
+2025-11-13 14:53:44 - research_agent - INFO -   [17/66] Extracting: benchmark_comparison
+2025-11-13 14:53:44 - bedrock_client - INFO - Extracting information for prompt: Identify benchmarks against other models. Provide comparative performance data in both descriptive f...
+2025-11-13 14:54:06 - bedrock_client - INFO - Successfully extracted information (7717 chars)
+2025-11-13 14:54:06 - research_agent - INFO -   [18/66] Extracting: safety_alignment
+2025-11-13 14:54:06 - bedrock_client - INFO - Extracting information for prompt: Identify safety and alignment measures. Describe how the model has been aligned with human values, s...
+2025-11-13 14:54:49 - bedrock_client - INFO - Successfully extracted information (15511 chars)
+2025-11-13 14:54:49 - research_agent - INFO - 
+Processing category: Model Details (5 parameters)
+2025-11-13 14:54:49 - research_agent - INFO -   [19/66] Extracting: model_name
+2025-11-13 14:54:49 - bedrock_client - INFO - Extracting information for prompt: What is the official name and version of the model?...
+2025-11-13 14:54:54 - bedrock_client - INFO - Successfully extracted information (1218 chars)
+2025-11-13 14:54:54 - research_agent - INFO -   [20/66] Extracting: release_date
+2025-11-13 14:54:54 - bedrock_client - INFO - Extracting information for prompt: When was the model released or last updated?...
+2025-11-13 14:54:59 - bedrock_client - INFO - Successfully extracted information (1382 chars)
+2025-11-13 14:54:59 - research_agent - INFO -   [21/66] Extracting: model_description
+2025-11-13 14:54:59 - bedrock_client - INFO - Extracting information for prompt: Provide a comprehensive description of the model including its capabilities, features, and technical...
+2025-11-13 14:55:34 - bedrock_client - INFO - Successfully extracted information (12258 chars)
+2025-11-13 14:55:34 - research_agent - INFO -   [22/66] Extracting: license
+2025-11-13 14:55:34 - bedrock_client - INFO - Extracting information for prompt: What is the licensing model? (e.g., open source, proprietary, commercial, research-only, Apache 2.0,...
+2025-11-13 14:55:40 - bedrock_client - INFO - Successfully extracted information (1502 chars)
+2025-11-13 14:55:40 - research_agent - INFO -   [23/66] Extracting: documentation_resources
+2025-11-13 14:55:40 - bedrock_client - INFO - Extracting information for prompt: What documentation and resources are available? Include links to model cards, technical papers, API ...
+2025-11-13 14:55:51 - bedrock_client - INFO - Successfully extracted information (4186 chars)
+2025-11-13 14:55:51 - research_agent - INFO - 
+Processing category: Model Usability (5 parameters)
+2025-11-13 14:55:51 - research_agent - INFO -   [24/66] Extracting: ease_of_use
+2025-11-13 14:55:51 - bedrock_client - INFO - Extracting information for prompt: How easy is it to use this model? Describe the setup process, integration complexity, and user-frien...
+2025-11-13 14:55:57 - bedrock_client - INFO - Successfully extracted information (1877 chars)
+2025-11-13 14:55:57 - research_agent - INFO -   [25/66] Extracting: api_availability
+2025-11-13 14:55:57 - bedrock_client - INFO - Extracting information for prompt: Is the model available via API? Describe API endpoints, SDK support, programming language support, a...
+2025-11-13 14:56:03 - bedrock_client - INFO - Successfully extracted information (1601 chars)
+2025-11-13 14:56:03 - research_agent - INFO -   [26/66] Extracting: deployment_options
+2025-11-13 14:56:03 - bedrock_client - INFO - Extracting information for prompt: What deployment options are available? (e.g., cloud-hosted, on-premise, edge deployment, containeriz...
+2025-11-13 14:56:08 - bedrock_client - INFO - Successfully extracted information (1397 chars)
+2025-11-13 14:56:08 - research_agent - INFO -   [27/66] Extracting: fine_tuning_capability
+2025-11-13 14:56:08 - bedrock_client - INFO - Extracting information for prompt: Can the model be fine-tuned? Describe fine-tuning options, custom training capabilities, and any res...
+2025-11-13 14:56:13 - bedrock_client - INFO - Successfully extracted information (1451 chars)
+2025-11-13 14:56:13 - research_agent - INFO -   [28/66] Extracting: cost_pricing
+2025-11-13 14:56:13 - bedrock_client - INFO - Extracting information for prompt: What is the cost structure and pricing model? Include API pricing, compute costs, licensing fees, an...
+2025-11-13 14:56:18 - bedrock_client - INFO - Successfully extracted information (1283 chars)
+2025-11-13 14:56:18 - research_agent - INFO - 
+Processing category: Use Cases (4 parameters)
+2025-11-13 14:56:18 - research_agent - INFO -   [29/66] Extracting: primary_use_cases
+2025-11-13 14:56:18 - bedrock_client - INFO - Extracting information for prompt: What are the primary use cases this model excels at? Provide specific examples and application scena...
+2025-11-13 14:56:28 - bedrock_client - INFO - Successfully extracted information (3270 chars)
+2025-11-13 14:56:28 - research_agent - INFO -   [30/66] Extracting: industry_applications
+2025-11-13 14:56:28 - bedrock_client - INFO - Extracting information for prompt: What industry-specific applications is this model suitable for? (e.g., healthcare, finance, legal, e...
+2025-11-13 14:56:37 - bedrock_client - INFO - Successfully extracted information (2727 chars)
+2025-11-13 14:56:37 - research_agent - INFO -   [31/66] Extracting: task_capabilities
+2025-11-13 14:56:37 - bedrock_client - INFO - Extracting information for prompt: What specific tasks can this model perform? (e.g., text generation, summarization, translation, ques...
+2025-11-13 14:56:47 - bedrock_client - INFO - Successfully extracted information (3615 chars)
+2025-11-13 14:56:47 - research_agent - INFO -   [32/66] Extracting: example_implementations
+2025-11-13 14:56:47 - bedrock_client - INFO - Extracting information for prompt: Provide example implementations or real-world case studies demonstrating the model's capabilities....
+2025-11-13 14:57:06 - bedrock_client - INFO - Successfully extracted information (6223 chars)
+2025-11-13 14:57:06 - research_agent - INFO - 
+Processing category: Intended Use (4 parameters)
+2025-11-13 14:57:06 - research_agent - INFO -   [33/66] Extracting: target_users
+2025-11-13 14:57:06 - bedrock_client - INFO - Extracting information for prompt: Who are the intended users of this model? (e.g., researchers, developers, enterprises, general publi...
+2025-11-13 14:57:12 - bedrock_client - INFO - Successfully extracted information (1898 chars)
+2025-11-13 14:57:12 - research_agent - INFO -   [34/66] Extracting: recommended_applications
+2025-11-13 14:57:12 - bedrock_client - INFO - Extracting information for prompt: What are the recommended applications and use patterns for optimal performance?...
+2025-11-13 14:57:23 - bedrock_client - INFO - Successfully extracted information (3519 chars)
+2025-11-13 14:57:23 - research_agent - INFO -   [35/66] Extracting: use_restrictions
+2025-11-13 14:57:23 - bedrock_client - INFO - Extracting information for prompt: Are there any restrictions on use? Describe prohibited uses, content policies, and acceptable use gu...
+2025-11-13 14:57:45 - bedrock_client - INFO - Successfully extracted information (7236 chars)
+2025-11-13 14:57:45 - research_agent - INFO -   [36/66] Extracting: best_practices
+2025-11-13 14:57:45 - bedrock_client - INFO - Extracting information for prompt: What are the best practices for using this model effectively and responsibly?...
+2025-11-13 14:58:11 - bedrock_client - INFO - Successfully extracted information (9171 chars)
+2025-11-13 14:58:11 - research_agent - INFO - 
+Processing category: Hardware/Software Requirements (4 parameters)
+2025-11-13 14:58:11 - research_agent - INFO -   [37/66] Extracting: minimum_hardware
+2025-11-13 14:58:11 - bedrock_client - INFO - Extracting information for prompt: What are the minimum hardware requirements? Specify GPU/TPU requirements, RAM, storage, and compute ...
+2025-11-13 14:58:15 - bedrock_client - INFO - Successfully extracted information (1364 chars)
+2025-11-13 14:58:15 - research_agent - INFO -   [38/66] Extracting: recommended_hardware
+2025-11-13 14:58:15 - bedrock_client - INFO - Extracting information for prompt: What are the recommended hardware specifications for optimal performance?...
+2025-11-13 14:58:19 - bedrock_client - INFO - Successfully extracted information (1202 chars)
+2025-11-13 14:58:19 - research_agent - INFO -   [39/66] Extracting: software_dependencies
+2025-11-13 14:58:19 - bedrock_client - INFO - Extracting information for prompt: What software dependencies and frameworks are required? (e.g., PyTorch, TensorFlow, CUDA versions, o...
+2025-11-13 14:58:24 - bedrock_client - INFO - Successfully extracted information (1564 chars)
+2025-11-13 14:58:24 - research_agent - INFO -   [40/66] Extracting: scalability
+2025-11-13 14:58:24 - bedrock_client - INFO - Extracting information for prompt: How does the model scale? Describe distributed computing support, multi-GPU capabilities, and horizo...
+2025-11-13 14:58:31 - bedrock_client - INFO - Successfully extracted information (1922 chars)
+2025-11-13 14:58:31 - research_agent - INFO - 
+Processing category: Training Data (5 parameters)
+2025-11-13 14:58:31 - research_agent - INFO -   [41/66] Extracting: data_sources
+2025-11-13 14:58:31 - bedrock_client - INFO - Extracting information for prompt: What data sources were used for training? Describe datasets, corpora, and data collection methods....
+2025-11-13 14:58:38 - bedrock_client - INFO - Successfully extracted information (2208 chars)
+2025-11-13 14:58:38 - research_agent - INFO -   [42/66] Extracting: data_size
+2025-11-13 14:58:38 - bedrock_client - INFO - Extracting information for prompt: What is the size of the training data? Specify number of tokens, documents, images, or other relevan...
+2025-11-13 14:58:43 - bedrock_client - INFO - Successfully extracted information (1339 chars)
+2025-11-13 14:58:43 - research_agent - INFO -   [43/66] Extracting: data_curation
+2025-11-13 14:58:43 - bedrock_client - INFO - Extracting information for prompt: How was the training data curated? Describe filtering, cleaning, deduplication, and quality control ...
+2025-11-13 14:58:53 - bedrock_client - INFO - Successfully extracted information (3360 chars)
+2025-11-13 14:58:53 - research_agent - INFO -   [44/66] Extracting: data_composition
+2025-11-13 14:58:53 - bedrock_client - INFO - Extracting information for prompt: What is the composition of the training data? Describe language distribution, domain coverage, tempo...
+2025-11-13 14:59:01 - bedrock_client - INFO - Successfully extracted information (2677 chars)
+2025-11-13 14:59:01 - research_agent - INFO -   [45/66] Extracting: data_limitations
+2025-11-13 14:59:01 - bedrock_client - INFO - Extracting information for prompt: What are the limitations of the training data? Identify biases, gaps, known issues, and data quality...
+2025-11-13 14:59:23 - bedrock_client - INFO - Successfully extracted information (6872 chars)
+2025-11-13 14:59:23 - research_agent - INFO - 
+Processing category: Evaluation Results (5 parameters)
+2025-11-13 14:59:23 - research_agent - INFO -   [46/66] Extracting: benchmark_scores
+2025-11-13 14:59:23 - bedrock_client - INFO - Extracting information for prompt: What are the model's scores on standard benchmarks? Provide specific numerical results across releva...
+2025-11-13 14:59:31 - bedrock_client - INFO - Successfully extracted information (2535 chars)
+2025-11-13 14:59:31 - research_agent - INFO -   [47/66] Extracting: performance_analysis
+2025-11-13 14:59:31 - bedrock_client - INFO - Extracting information for prompt: Provide detailed performance analysis including strengths, weaknesses, and performance across differ...
+2025-11-13 15:00:05 - bedrock_client - INFO - Successfully extracted information (11939 chars)
+2025-11-13 15:00:05 - research_agent - INFO -   [48/66] Extracting: comparison_metrics
+2025-11-13 15:00:05 - bedrock_client - INFO - Extracting information for prompt: How does this model compare to state-of-the-art alternatives? Provide comparative analysis with comp...
+2025-11-13 15:00:25 - bedrock_client - INFO - Successfully extracted information (6972 chars)
+2025-11-13 15:00:25 - research_agent - INFO -   [49/66] Extracting: evaluation_methodology
+2025-11-13 15:00:25 - bedrock_client - INFO - Extracting information for prompt: What evaluation methodology was used? Describe testing procedures, evaluation frameworks, and valida...
+2025-11-13 15:00:55 - bedrock_client - INFO - Successfully extracted information (10732 chars)
+2025-11-13 15:00:55 - research_agent - INFO -   [50/66] Extracting: limitations_performance
+2025-11-13 15:00:55 - bedrock_client - INFO - Extracting information for prompt: What are the known performance limitations? Identify edge cases, failure modes, and scenarios where ...
+2025-11-13 15:01:18 - bedrock_client - INFO - Successfully extracted information (7454 chars)
+2025-11-13 15:01:18 - research_agent - INFO - 
+Processing category: Security (5 parameters)
+2025-11-13 15:01:18 - research_agent - INFO -   [51/66] Extracting: security_measures
+2025-11-13 15:01:18 - bedrock_client - INFO - Extracting information for prompt: What security measures are implemented? Describe authentication, authorization, encryption, and acce...
+2025-11-13 15:01:23 - bedrock_client - INFO - Successfully extracted information (1699 chars)
+2025-11-13 15:01:23 - research_agent - INFO -   [52/66] Extracting: vulnerability_assessment
+2025-11-13 15:01:23 - bedrock_client - INFO - Extracting information for prompt: Has the model undergone security vulnerability assessment? Describe adversarial testing, prompt inje...
+2025-11-13 15:01:38 - bedrock_client - INFO - Successfully extracted information (4631 chars)
+2025-11-13 15:01:38 - research_agent - INFO -   [53/66] Extracting: data_privacy
+2025-11-13 15:01:38 - bedrock_client - INFO - Extracting information for prompt: How is data privacy protected? Describe data handling practices, PII protection, and privacy-preserv...
+2025-11-13 15:01:49 - bedrock_client - INFO - Successfully extracted information (3894 chars)
+2025-11-13 15:01:49 - research_agent - INFO -   [54/66] Extracting: adversarial_robustness
+2025-11-13 15:01:49 - bedrock_client - INFO - Extracting information for prompt: What is the model's robustness against adversarial attacks? Describe testing results and defensive m...
+2025-11-13 15:01:55 - bedrock_client - INFO - Successfully extracted information (1800 chars)
+2025-11-13 15:01:55 - research_agent - INFO -   [55/66] Extracting: incident_response
+2025-11-13 15:01:55 - bedrock_client - INFO - Extracting information for prompt: What incident response and monitoring capabilities exist? Describe security monitoring, anomaly dete...
+2025-11-13 15:02:01 - bedrock_client - INFO - Successfully extracted information (1936 chars)
+2025-11-13 15:02:01 - research_agent - INFO - 
+Processing category: Legal/Compliance (5 parameters)
+2025-11-13 15:02:01 - research_agent - INFO -   [56/66] Extracting: regulatory_compliance
+2025-11-13 15:02:01 - bedrock_client - INFO - Extracting information for prompt: What regulatory frameworks does this model comply with? (e.g., GDPR, CCPA, HIPAA, AI Act, industry-s...
+2025-11-13 15:02:09 - bedrock_client - INFO - Successfully extracted information (2065 chars)
+2025-11-13 15:02:09 - research_agent - INFO -   [57/66] Extracting: intellectual_property
+2025-11-13 15:02:09 - bedrock_client - INFO - Extracting information for prompt: What are the intellectual property considerations? Describe copyright, patents, attribution requirem...
+2025-11-13 15:02:17 - bedrock_client - INFO - Successfully extracted information (2673 chars)
+2025-11-13 15:02:17 - research_agent - INFO -   [58/66] Extracting: terms_of_service
+2025-11-13 15:02:17 - bedrock_client - INFO - Extracting information for prompt: What are the terms of service and usage agreements? Include legal obligations, warranties, and liabi...
+2025-11-13 15:02:26 - bedrock_client - INFO - Successfully extracted information (3237 chars)
+2025-11-13 15:02:26 - research_agent - INFO -   [59/66] Extracting: audit_trail
+2025-11-13 15:02:26 - bedrock_client - INFO - Extracting information for prompt: What audit and compliance logging capabilities exist? Describe traceability, record-keeping, and com...
+2025-11-13 15:02:32 - bedrock_client - INFO - Successfully extracted information (1798 chars)
+2025-11-13 15:02:32 - research_agent - INFO -   [60/66] Extracting: jurisdictional_restrictions
+2025-11-13 15:02:32 - bedrock_client - INFO - Extracting information for prompt: Are there jurisdictional or geographic restrictions on model usage? Identify any legal or regulatory...
+2025-11-13 15:02:37 - bedrock_client - INFO - Successfully extracted information (1633 chars)
+2025-11-13 15:02:37 - research_agent - INFO - 
+Processing category: Ethical Considerations (6 parameters)
+2025-11-13 15:02:37 - research_agent - INFO -   [61/66] Extracting: bias_fairness
+2025-11-13 15:02:37 - bedrock_client - INFO - Extracting information for prompt: What bias and fairness evaluations have been conducted? Describe identified biases, fairness metrics...
+2025-11-13 15:02:52 - bedrock_client - INFO - Successfully extracted information (4938 chars)
+2025-11-13 15:02:52 - research_agent - INFO -   [62/66] Extracting: transparency
+2025-11-13 15:02:52 - bedrock_client - INFO - Extracting information for prompt: What transparency measures are in place? Describe model interpretability, explainability features, a...
+2025-11-13 15:03:17 - bedrock_client - INFO - Successfully extracted information (8520 chars)
+2025-11-13 15:03:17 - research_agent - INFO -   [63/66] Extracting: social_impact
+2025-11-13 15:03:17 - bedrock_client - INFO - Extracting information for prompt: What is the potential social impact of this model? Analyze both positive applications and potential ...
+2025-11-13 15:03:52 - bedrock_client - INFO - Successfully extracted information (12423 chars)
+2025-11-13 15:03:52 - research_agent - INFO -   [64/66] Extracting: accountability
+2025-11-13 15:03:52 - bedrock_client - INFO - Extracting information for prompt: What accountability mechanisms exist? Describe governance structures, responsibility frameworks, and...
+2025-11-13 15:04:09 - bedrock_client - INFO - Successfully extracted information (5589 chars)
+2025-11-13 15:04:09 - research_agent - INFO -   [65/66] Extracting: environmental_impact
+2025-11-13 15:04:09 - bedrock_client - INFO - Extracting information for prompt: What is the environmental impact beyond training? Consider inference energy consumption, carbon foot...
+2025-11-13 15:04:15 - bedrock_client - INFO - Successfully extracted information (1688 chars)
+2025-11-13 15:04:15 - research_agent - INFO -   [66/66] Extracting: human_oversight
+2025-11-13 15:04:15 - bedrock_client - INFO - Extracting information for prompt: What human oversight and human-in-the-loop mechanisms are recommended or required? Describe when and...
+2025-11-13 15:04:38 - bedrock_client - INFO - Successfully extracted information (8346 chars)
+2025-11-13 15:04:38 - research_agent - INFO - 
+Completed extraction for all 66 parameters
+2025-11-13 15:04:38 - research_agent - INFO - 
+[6/6] Generating Word document...
+2025-11-13 15:04:38 - document_generator - INFO - Creating Word document...
+2025-11-13 15:04:39 - document_generator - INFO - Document saved successfully: output/research_report_20251113_150438.docx
+2025-11-13 15:04:39 - research_agent - INFO - ================================================================================
+2025-11-13 15:04:39 - research_agent - INFO - Research completed successfully!
+2025-11-13 15:04:39 - research_agent - INFO - Output document: output/research_report_20251113_150438.docx
+2025-11-13 15:04:39 - research_agent - INFO - ================================================================================
+2025-11-13 15:04:39 - __main__ - INFO - 
+✓ Research agent completed successfully!

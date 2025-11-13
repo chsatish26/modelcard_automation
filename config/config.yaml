@@ -1,0 +1,99 @@
+# Research Agent Configuration File
+
+# AWS Bedrock LLM Configuration
+bedrock:
+  region: "us-east-1"
+  # Main model for research and content generation
+  primary_model: "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+  # Alternative models (uncomment to use)
+  # primary_model: "anthropic.claude-3-sonnet-20240229-v1:0"
+  # primary_model: "anthropic.claude-3-haiku-20240307-v1:0"
+  # primary_model: "meta.llama3-1-70b-instruct-v1:0"
+  # primary_model: "meta.llama3-1-8b-instruct-v1:0"
+  # primary_model: "mistral.mistral-large-2402-v1:0"
+  
+  # Model parameters
+  # Note: Claude models only support either temperature OR top_p, not both
+  # If both are specified, temperature will be used
+  max_tokens: 4096
+  temperature: 0.7
+  # top_p: 0.9  # Commented out - only use one of temperature or top_p
+
+# Input/Output Settings
+paths:
+  input_folder: "./input_docs"
+  output_folder: "./output"
+  template_file: "./config/modelcard_template_plain.json"
+
+# Web Search Configuration
+web_search:
+  enabled: true
+  max_results: 10
+  timeout: 30
+  user_agent: "Research-Agent/1.0"
+
+# Web Links to Research (Add URLs here)
+web_links:
+  - "https://www.anthropic.com/news/claude-haiku-4-5"
+
+  # Add more URLs as needed
+
+# Document Processing
+document_processing:
+  supported_formats:
+    - ".txt"
+    - ".pdf"
+    - ".docx"
+    - ".json"
+  max_file_size_mb: 50
+  encoding: "utf-8"
+
+# Output Document Formatting
+output_formatting:
+  document_title: "Model Card Research Report"
+  author: "Research Agent"
+  include_table_of_contents: true
+  include_summary: true
+  date_format: "%Y-%m-%d %H:%M:%S"
+  
+  # Styling
+  heading_styles:
+    category: "Heading 1"
+    parameter: "Heading 2"
+  
+  # Table formatting preferences
+  table_style: "Light Grid Accent 1"
+  
+# Content Extraction Settings
+content_extraction:
+  min_content_length: 50  # Minimum characters for valid content
+  include_sources: true
+  include_citations: true
+  
+# Prompt Template Settings
+prompt_templates:
+  # You can customize these templates based on requirements
+  system_prompt: |
+    You are an expert AI research analyst specializing in extracting structured information 
+    about machine learning models and AI systems. Your task is to analyze documents and web 
+    content to extract specific information according to provided prompts. Be thorough, 
+    accurate, and provide detailed responses with proper citations when available.
+  
+  extraction_prompt: |
+    Based on the following documents and web content, please answer this question:
+    
+    {prompt}
+    
+    Provide a comprehensive, well-structured answer. If the information is available in 
+    tabular format, indicate that clearly. Include specific details, numbers, and citations 
+    where applicable. If the information is not found, state "Information not available 
+    in provided sources."
+    
+    Sources:
+    {sources}
+
+# Logging Configuration
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  log_file: "./output/research_agent.log"
+  console_output: true
